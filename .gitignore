@@ -1,0 +1,35 @@
+Compiled Java class files
+
+*.class
+
+Log files
+
+*.log
+logs/
+
+Build directories (Maven, Gradle)
+
+target/
+build/
+out/
+
+IDE-specific files
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+
+Packaged application files
+
+*.jar
+*.war
+*.ear
+
+OS-specific files
+
+.DS_Store
+Thumbs.db
